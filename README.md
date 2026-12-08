@@ -6,8 +6,7 @@ ChangeShield is a decision-support prototype for manufacturing planners. When en
 
 > Built for a hackathon: *AI-Driven Engineering Change Management for Resilient Material and Sourcing Decisions.*
 
-![ChangeShield screenshot](docs/screenshot-plan.png)
-<!-- Add a screenshot of the Plan page at docs/screenshot-plan.png -->
+
 
 ---
 
