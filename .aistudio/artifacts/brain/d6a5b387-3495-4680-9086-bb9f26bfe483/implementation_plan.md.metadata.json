@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan to fix Copilot deterministic Intent Router (BUG 1) and shared Gemini connection diagnostics & grounding (BUG 2), incorporating user preferences for a top-bar Settings modal, preview-with-Apply-to-Lab What-If flow, and dismissible Copilot diagnostics banner.",
+  "updatedAt":  "2026-12-03T18:01:27.792277897Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ChangeShield",
+  "description": "AI-assisted decision-support platform for manufacturing engineering changes. Deterministic material simulation, constraint-checked scenario optimization, and audit-ready approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
